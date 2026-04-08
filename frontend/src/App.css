@@ -38,6 +38,19 @@ h1 {
   font-size: 2rem;
 }
 
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(14, 64, 43, 0.32);
+}
+
 .subtitle {
   margin: 0 0 24px;
   color: #b1cdb8;

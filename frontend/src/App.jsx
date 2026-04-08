@@ -138,7 +138,14 @@ function App() {
   return (
     <div className="app">
       <div className="card">
-        <h1>AI Text Assistant</h1>
+        <div className="title-row">
+          <img
+            className="title-logo"
+            src="/ai-powered-support.png"
+            alt="AI Text Assistant logo"
+          />
+          <h1>AI Text Assistant</h1>
+        </div>
         <p className="subtitle">
           Paste text, choose an action, and get an AI-powered result.
         </p>
