@@ -124,6 +124,21 @@ app.get("/api/health", (req, res) => {
   });
 });
 
+app.get("/health", (req, res) => {
+  res.json({
+    status: "ok",
+    service: "ai-text-assistant-backend",
+    timestamp: new Date().toISOString(),
+  });
+});
+
+app.get("/", (req, res) => {
+  res.json({
+    message: "AI Text Assistant backend is running.",
+    health: "/api/health",
+  });
+});
+
 app.post("/api/assist", checkRateLimit, async (req, res) => {
   try {
     const { text, action } = req.body;
